@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 540" width="720" height="540" role="img" aria-label="章节页版式示意，4:3"><defs>
+    <linearGradient id="section-4x3-sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfd5cf"/><stop offset=".48" stop-color="#e8dcc8"/><stop offset="1" stop-color="#f3e8d4"/></linearGradient>
+    <radialGradient id="section-4x3-sun" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#f6d7a4" stop-opacity=".95"/><stop offset=".5" stop-color="#efc88e" stop-opacity=".35"/><stop offset="1" stop-color="#efc88e" stop-opacity="0"/></radialGradient>
+    <linearGradient id="section-4x3-water" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a7b2ae"/><stop offset="1" stop-color="#7d8d8a"/></linearGradient>
+    <linearGradient id="section-4x3-glass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#485452"/><stop offset="1" stop-color="#2c3635"/></linearGradient>
+    <linearGradient id="section-4x3-room" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#dcc4a3"/><stop offset="1" stop-color="#b99973"/></linearGradient>
+    <linearGradient id="section-4x3-outside" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8c8c8"/><stop offset=".6" stop-color="#e7d5b6"/><stop offset="1" stop-color="#cdbb9e"/></linearGradient>
+    <linearGradient id="section-4x3-col" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#d3c2a9"/><stop offset=".55" stop-color="#efe2cd"/><stop offset="1" stop-color="#bfa98d"/></linearGradient>
+    <linearGradient id="section-4x3-floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d6c3a7"/><stop offset="1" stop-color="#b89f80"/></linearGradient>
+    <radialGradient id="section-4x3-lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffe6b8" stop-opacity=".7"/><stop offset="1" stop-color="#ffe6b8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="section-4x3-board" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f0ece3"/><stop offset="1" stop-color="#e2dace"/></linearGradient>
+    
+  </defs><rect width="720" height="540" fill="#f7f5f0"/><text x="64.8" y="228.8" text-anchor="start" font-family="'Songti SC','STSong','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="38" font-weight="500" fill="#26231f">03</text><text x="267" y="246.3" text-anchor="start" font-family="'Songti SC','STSong','Noto Serif CJK SC','Source Han Serif SC',serif" font-size="28.5" font-weight="500" fill="#26231f">方案</text><line x1="267" y1="298.8" x2="655.2" y2="298.8" stroke="#a88a52" stroke-width="0.97"/></svg>
