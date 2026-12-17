@@ -54,6 +54,7 @@ node t1_core.mjs                # 核心网格与导出：31/31
 node t4_export.mjs              # 浏览器点击导出 3 组参数：3 组，脚本错误 0
 node t5_app.mjs                 # 工具页：23/23
 node shot25.mjs                 # 首页：33/33（含 axe、移动端、减少动态、交互）
+node deploy_check.mjs           # 线上逐文件比对：39/39（需先部署）
 pip install python-pptx          # t3 读回 PPTX 用；t3 另需 LibreOffice 与 poppler
 ```
 
