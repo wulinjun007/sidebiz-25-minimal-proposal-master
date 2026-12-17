@@ -1,0 +1,22 @@
+{
+ "pass": 9,
+ "total": 9,
+ "lines": [
+  "PASS 套话词扫描 0 命中（不含第 09 节）",
+  "PASS 没有残留占位 {WS: / undefined / None / NaN",
+  "PASS 站内锚点全部有目标",
+  "PASS 所有图片有 alt 且加载成功（26 张）",
+  "PASS 3 张 AI 图都标了“AI 生成”",
+  "PASS 20 张项目展签",
+  "PASS 首页里嵌入的工具加载出 7 个缩略图",
+  "PASS 0 个外部请求、0 个 4xx/5xx、0 个脚本错误",
+  "PASS 390 宽首页无横向滚动"
+ ],
+ "info": {
+  "hits": [],
+  "jiushi": 0,
+  "zhijie": 0,
+  "images": 26
+ },
+ "at": "2026-12-17T03:30:24.975Z"
+}

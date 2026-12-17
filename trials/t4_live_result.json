@@ -1,0 +1,89 @@
+[
+ {
+  "hash": "",
+  "params": {
+   "ratio": "16:9",
+   "margin": 0.12,
+   "bottomRatio": 1.5,
+   "cols": 12,
+   "gutter": 0.03,
+   "base": 12,
+   "scale": 1.333,
+   "showGrid": true,
+   "showBaseline": false
+  },
+  "files": [
+   {
+    "name": "proposal-master-16x9-12col.pptx",
+    "bytes": 129691
+   },
+   {
+    "name": "proposal-master-16x9-12col-grid.pdf",
+    "bytes": 10587
+   },
+   {
+    "name": "proposal-master-16x9-12col-tokens.json",
+    "bytes": 3787
+   }
+  ],
+  "errs": []
+ },
+ {
+  "hash": "#ratio=4:3&margin=8&bottomRatio=1.2&cols=8&gutter=2&base=11&scale=1.25&page=mixed",
+  "params": {
+   "ratio": "4:3",
+   "margin": 0.08,
+   "bottomRatio": 1.2,
+   "cols": 8,
+   "gutter": 0.02,
+   "base": 11,
+   "scale": 1.25,
+   "showGrid": true,
+   "showBaseline": false
+  },
+  "files": [
+   {
+    "name": "proposal-master-4x3-8col.pptx",
+    "bytes": 129680
+   },
+   {
+    "name": "proposal-master-4x3-8col-grid.pdf",
+    "bytes": 9599
+   },
+   {
+    "name": "proposal-master-4x3-8col-tokens.json",
+    "bytes": 3786
+   }
+  ],
+  "errs": []
+ },
+ {
+  "hash": "#ratio=A3&margin=16&bottomRatio=2&cols=6&gutter=4&base=14&scale=1.5&page=drawing",
+  "params": {
+   "ratio": "A3",
+   "margin": 0.16,
+   "bottomRatio": 2,
+   "cols": 6,
+   "gutter": 0.04,
+   "base": 14,
+   "scale": 1.5,
+   "showGrid": true,
+   "showBaseline": false
+  },
+  "files": [
+   {
+    "name": "proposal-master-A3-6col.pptx",
+    "bytes": 129742
+   },
+   {
+    "name": "proposal-master-A3-6col-grid.pdf",
+    "bytes": 9371
+   },
+   {
+    "name": "proposal-master-A3-6col-tokens.json",
+    "bytes": 3791
+   }
+  ],
+  "errs": []
+ }
+]

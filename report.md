@@ -347,7 +347,7 @@
 | t4 浏览器点击导出 3 组参数 | 3 组，脚本错误 0 | trials/t4_result.json |
 | t5 页面工具（控件、键盘、axe 含反例、外部请求、390 宽、file://） | 23/23 | trials/t5_result.json |
 | 文案扫描 + 截图 + 锚点 + 图片 alt | 9/9 | trials/shot25_result.json |
-| 上线后 t4 / t5（线上地址） | 未运行 | trials/t5_live_result.json |
-| 上线后文案与截图 | 未运行 | trials/shot25_live_result.json |
-| 部署逐文件核对（curl HEAD 200 + 字节比对） | 未运行 | trials/deploy_check.json |
+| 上线后 t4 / t5（线上地址） | 3 组导出；22/22 | trials/t5_live_result.json |
+| 上线后文案与截图 | 9/9 | trials/shot25_live_result.json |
+| 部署逐文件核对（curl 返回 200 + 逐字节比对） | 64/64 | trials/deploy_check.json |
 
