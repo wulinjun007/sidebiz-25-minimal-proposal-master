@@ -165,7 +165,7 @@ ver_rows = [
  ["文案扫描 + 截图 + 锚点 + 图片 alt", res(SHOT), "trials/shot25_result.json"],
  ["上线后 t4 / t5（线上地址）", (f'{len(T4L)} 组导出；' if T4L else "") + res(T5L), "trials/t5_live_result.json"],
  ["上线后文案与截图", res(SHOTL), "trials/shot25_live_result.json"],
- ["部署逐文件核对（curl HEAD 200 + 字节比对）", f'{DEP.get("ok", "?")}/{DEP.get("total", "?")}' if DEP else "未运行", "trials/deploy_check.json"],
+ ["部署逐文件核对（curl 返回 200 + 逐字节比对）", f'{DEP.get("ok", "?")}/{DEP.get("total", "?")}' if DEP else "未运行", "trials/deploy_check.json"],
 ]
 verify = tbl(["检查", "结果", "原始记录"], ver_rows) + fig("media/tests.svg", "各项测试通过数", "测试通过数")
 hero = f'''<header class="hero"><div class="hl"><p class="no">副业方向 25　·　提案排版</p><h1>高留白极简提案母版</h1><p class="lead">给建筑、工业、产品提案用的 PPT 母版系统：7 种版式、3 种比例、一套 12 列网格。页面里的工具可以调参数并导出 PPTX、PDF 网格规格和 Figma token。</p>

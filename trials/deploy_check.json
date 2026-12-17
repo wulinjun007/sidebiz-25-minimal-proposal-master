@@ -1,0 +1,14 @@
+{
+ "at": "2026-12-17 11:29:57 Asia/Shanghai",
+ "url": "https://wulinjun007.github.io/sidebiz-25-minimal-proposal-master/",
+ "method": "curl GET 每个文件，状态码 200 且与本地逐字节 cmp 一致；请求间隔 0.22s（≤5 次/秒）",
+ "ok": 64,
+ "total": 64,
+ "failed": [],
+ "pagesDeployment": {
+  "environment": "github-pages",
+  "ref": "gh-pages",
+  "sha": "2e202b8",
+  "created": "2026-12-17 11:29:10 Asia/Shanghai"
+ }
+}
