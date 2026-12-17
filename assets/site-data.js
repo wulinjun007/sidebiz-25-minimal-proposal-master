@@ -1,7 +1,7 @@
 /* 自动生成：python3 _build_site.py */
 window.SITE_DATA = {
  "meta": {
-  "builtAt": "2026-12-18 00:29",
+  "builtAt": "2026-12-18 00:34",
   "repo": "https://github.com/wulinjun007/sidebiz-25-minimal-proposal-master",
   "live": "https://wulinjun007.github.io/sidebiz-25-minimal-proposal-master/",
   "queried": "2026-12-17 10:28:18 – 10:29:29",
@@ -1196,12 +1196,12 @@ window.SITE_DATA = {
   ],
   [
    "上线后首页内容与交互",
-   "9/9",
+   "33/33",
    "trials/shot25_live_result.json"
   ],
   [
    "部署逐文件核对（curl 返回 200 + 逐字节比对）",
-   "64/64",
+   "39/39",
    "trials/deploy_check.json"
   ]
  ],
@@ -1246,7 +1246,7 @@ window.SITE_DATA = {
    "id": "rounds-verify",
    "title": "去 AI 味 5 轮与验证记录",
    "summary": "套话扫描、事实对账、证据口径、长句、术语解释 5 轮；t1 / t3 / t4 / t5 / 首页 / 部署逐项记录。",
-   "html": "<h4>去 AI 味 5 轮</h4><div class=\"tw\"><table class=\"\"><thead><tr><th scope=\"col\">轮</th><th scope=\"col\">主题</th><th scope=\"col\">发现</th><th scope=\"col\">改动</th><th scope=\"col\">结果</th></tr></thead><tbody><tr><td class=\"nw\">R1</td><td class=\"nw\">套话和口头禅</td><td>套话词扫描命中 [&#x27;正好&#x27;, &#x27;恰好&#x27;]，都在“首轮失败与修复”表里我写的 LibreOffice 那一条；「就是」0 次、「直接」0 次。</td><td>「恰好 960×540pt」改成「等于 960×540pt」，「读回正好 960pt」改成「读回是 960pt」。</td><td class=\"nw\">套话词命中 []</td></tr><tr><td class=\"nw\">R2</td><td class=\"nw\">事实对账</td><td>t1 实际是 81 组参数 × 7 版式 = 567 次校验，正文写成了「567 种参数组合」（1 处）；「已在详情页写明」不成立，详情页还没写；t5 共 23 项，正文「23 项通过」对上；封面占位图实算 830×234pt，和正文一致。</td><td>改成「81 组参数 × 7 版式 = 567 次校验」；「已在详情页写明」改成「上架草稿里要写明」。</td><td>「567 种参数组合」剩 0 处</td></tr><tr><td class=\"nw\">R3</td><td class=\"nw\">证据口径</td><td>开头结论写「店铺长期成交，需求真实」1 处：「长期」只有 1 年数据，「需求真实」是判断，没写口径。</td><td>改成「一年全店累计卖出 65,790 件，说明有人为这类模板付费（单品销量未知）」。</td><td>「需求真实」剩 0 处；“全店累计”出现 4 次</td></tr><tr><td class=\"nw\">R4</td><td class=\"nw\">长句</td><td>正文里超过 60 字没有句号或分号的句子 6 句，最长 88 字（交付清单一句）。</td><td>交付清单、第 1 个决定、占位图替换 3 句拆短，箭头串改成完整句子。</td><td>超过 60 字的句子剩 3 句，最长 68 字</td></tr><tr><td class=\"nw\">R5</td><td class=\"nw\">术语和读者</td><td>第一次出现「token」时没有解释（任务书第 2 个决定）；「DTCG」出现 5 次都没说是什么；Top 3 表里 headless 没翻译；Style Dictionary 样例用「; 」拼接，变成「;;」。</td><td>token、DTCG、headless 第一次出现处加一句解释；样例改用空格拼接。</td><td>「;;」剩 0 处；token 首次出现处带解释：是</td></tr></tbody></table></div><h4>验证记录</h4><div class=\"tw\"><table class=\"\"><thead><tr><th scope=\"col\">检查</th><th scope=\"col\">结果</th><th scope=\"col\">原始记录</th></tr></thead><tbody><tr><td>t1 网格与导出核心（手算对账 + 567 次版式校验）</td><td class=\"nw\">31/31</td><td>trials/t1_result.json</td></tr><tr><td>t3 Top 3 + PDF 交叉校验</td><td class=\"nw\">21/21</td><td>trials/t3_result.json</td></tr><tr><td>t4 浏览器点击导出 3 组参数</td><td>3 组，脚本错误 0</td><td>trials/t4_result.json</td></tr><tr><td>t5 页面工具（控件、键盘、axe 含反例、外部请求、390 宽、file://）</td><td class=\"nw\">23/23</td><td>trials/t5_result.json</td></tr><tr><td>首页内容、交互、锚点、图片、移动端与 axe</td><td class=\"nw\">33/33</td><td>trials/shot25_result.json</td></tr><tr><td>上线后 t4 / t5（线上地址）</td><td>3 组导出；22/22</td><td>trials/t5_live_result.json</td></tr><tr><td>上线后首页内容与交互</td><td class=\"nw\">9/9</td><td>trials/shot25_live_result.json</td></tr><tr><td>部署逐文件核对（curl 返回 200 + 逐字节比对）</td><td class=\"nw\">64/64</td><td>trials/deploy_check.json</td></tr></tbody></table></div>"
+   "html": "<h4>去 AI 味 5 轮</h4><div class=\"tw\"><table class=\"\"><thead><tr><th scope=\"col\">轮</th><th scope=\"col\">主题</th><th scope=\"col\">发现</th><th scope=\"col\">改动</th><th scope=\"col\">结果</th></tr></thead><tbody><tr><td class=\"nw\">R1</td><td class=\"nw\">套话和口头禅</td><td>套话词扫描命中 [&#x27;正好&#x27;, &#x27;恰好&#x27;]，都在“首轮失败与修复”表里我写的 LibreOffice 那一条；「就是」0 次、「直接」0 次。</td><td>「恰好 960×540pt」改成「等于 960×540pt」，「读回正好 960pt」改成「读回是 960pt」。</td><td class=\"nw\">套话词命中 []</td></tr><tr><td class=\"nw\">R2</td><td class=\"nw\">事实对账</td><td>t1 实际是 81 组参数 × 7 版式 = 567 次校验，正文写成了「567 种参数组合」（1 处）；「已在详情页写明」不成立，详情页还没写；t5 共 23 项，正文「23 项通过」对上；封面占位图实算 830×234pt，和正文一致。</td><td>改成「81 组参数 × 7 版式 = 567 次校验」；「已在详情页写明」改成「上架草稿里要写明」。</td><td>「567 种参数组合」剩 0 处</td></tr><tr><td class=\"nw\">R3</td><td class=\"nw\">证据口径</td><td>开头结论写「店铺长期成交，需求真实」1 处：「长期」只有 1 年数据，「需求真实」是判断，没写口径。</td><td>改成「一年全店累计卖出 65,790 件，说明有人为这类模板付费（单品销量未知）」。</td><td>「需求真实」剩 0 处；“全店累计”出现 4 次</td></tr><tr><td class=\"nw\">R4</td><td class=\"nw\">长句</td><td>正文里超过 60 字没有句号或分号的句子 6 句，最长 88 字（交付清单一句）。</td><td>交付清单、第 1 个决定、占位图替换 3 句拆短，箭头串改成完整句子。</td><td>超过 60 字的句子剩 3 句，最长 68 字</td></tr><tr><td class=\"nw\">R5</td><td class=\"nw\">术语和读者</td><td>第一次出现「token」时没有解释（任务书第 2 个决定）；「DTCG」出现 5 次都没说是什么；Top 3 表里 headless 没翻译；Style Dictionary 样例用「; 」拼接，变成「;;」。</td><td>token、DTCG、headless 第一次出现处加一句解释；样例改用空格拼接。</td><td>「;;」剩 0 处；token 首次出现处带解释：是</td></tr></tbody></table></div><h4>验证记录</h4><div class=\"tw\"><table class=\"\"><thead><tr><th scope=\"col\">检查</th><th scope=\"col\">结果</th><th scope=\"col\">原始记录</th></tr></thead><tbody><tr><td>t1 网格与导出核心（手算对账 + 567 次版式校验）</td><td class=\"nw\">31/31</td><td>trials/t1_result.json</td></tr><tr><td>t3 Top 3 + PDF 交叉校验</td><td class=\"nw\">21/21</td><td>trials/t3_result.json</td></tr><tr><td>t4 浏览器点击导出 3 组参数</td><td>3 组，脚本错误 0</td><td>trials/t4_result.json</td></tr><tr><td>t5 页面工具（控件、键盘、axe 含反例、外部请求、390 宽、file://）</td><td class=\"nw\">23/23</td><td>trials/t5_result.json</td></tr><tr><td>首页内容、交互、锚点、图片、移动端与 axe</td><td class=\"nw\">33/33</td><td>trials/shot25_result.json</td></tr><tr><td>上线后 t4 / t5（线上地址）</td><td>3 组导出；22/22</td><td>trials/t5_live_result.json</td></tr><tr><td>上线后首页内容与交互</td><td class=\"nw\">33/33</td><td>trials/shot25_live_result.json</td></tr><tr><td>部署逐文件核对（curl 返回 200 + 逐字节比对）</td><td class=\"nw\">39/39</td><td>trials/deploy_check.json</td></tr></tbody></table></div>"
   }
  ],
  "counts": {
