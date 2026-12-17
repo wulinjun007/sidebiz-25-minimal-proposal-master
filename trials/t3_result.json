@@ -1,0 +1,133 @@
+{
+ "zip": {
+  "slides": 7,
+  "layouts": 8,
+  "notes": 7
+ },
+ "libreoffice": {
+  "log": "convert /workspace/sidebiz-sites/25-minimal-proposal-master/exports/proposal-master-16x9-12col.pptx as a Impress document -> /workspace/sidebiz-sites/25-minimal-proposal-master/trials/out/proposal-mas",
+  "version": "LibreOffice 26.8.3.1 680(Build:1)",
+  "pages": 7,
+  "size": "960.009 x 540 pts",
+  "hasTitle": true
+ },
+ "pythonPptx": {
+  "slides": 7,
+  "slideW_pt": 959.9976377952756,
+  "slideH_pt": 540,
+  "layouts": [
+   "DEFAULT",
+   "封面",
+   "目录",
+   "章节页",
+   "大图页",
+   "图文混排页",
+   "图纸页",
+   "结尾页"
+  ],
+  "slideLayouts": [
+   "封面",
+   "目录",
+   "章节页",
+   "大图页",
+   "图文混排页",
+   "图纸页",
+   "结尾页"
+  ],
+  "coverLayoutShapes": [
+   {
+    "name": "Shape 0",
+    "x": 64.8,
+    "y": 64.8,
+    "w": 830.4,
+    "h": 234,
+    "ph": false
+   },
+   {
+    "name": "Text 1",
+    "x": 64.8,
+    "y": 64.8,
+    "w": 830.4,
+    "h": 28.8,
+    "ph": false
+   },
+   {
+    "name": "Shape 2",
+    "x": 64.8,
+    "y": 316.8,
+    "w": 830.4,
+    "h": 0,
+    "ph": false
+   },
+   {
+    "name": "Text 3",
+    "x": 64.8,
+    "y": 325.8,
+    "w": 477.65,
+    "h": 72,
+    "ph": true
+   },
+   {
+    "name": "Text 3",
+    "x": 629.2,
+    "y": 325.8,
+    "w": 266,
+    "h": 45,
+    "ph": true
+   }
+  ],
+  "slide1Texts": [
+   "滨水社区图书馆",
+   "方案汇报 · 2026.12（虚构示例）"
+  ],
+  "notes1": "版式：封面。替换占位图：选中灰色矩形 → 右键“更改图片”或删除后插入图片，按住 Shift 等比缩放到矩形大小。",
+  "coverImageMatches": 1
+ },
+ "styleDictionary": {
+  "version": "5.8.1",
+  "cssLines": 29,
+  "sample": [
+   "--color-gold: #a88a52;",
+   "--grid-gutter: 32.4px;",
+   "--font-sans: 'Source Han Sans SC', 'Noto Sans CJK SC', 'PingFang SC', 'Microsoft YaHei', sans-serif;",
+   "--size-h1: 57px;"
+  ]
+ },
+ "pdfLib": {
+  "pages": 8,
+  "size": {
+   "width": 960,
+   "height": 540
+  },
+  "title": "Minimal Proposal Master - Grid Spec"
+ },
+ "poppler": {
+  "pages": 8,
+  "warnings": ""
+ },
+ "pass": 21,
+ "total": 21,
+ "lines": [
+  "PASS PPTX 里有 7 张幻灯片、7 页备注",
+  "PASS PPTX 里有 ≥7 个版式（7 个母版 + 默认）",
+  "PASS LibreOffice Impress 能打开并转出 PDF",
+  "PASS LibreOffice 转出 7 页、960×540pt（±0.1pt，LO 按 1/100mm 取整）",
+  "PASS 转出的 PDF 里能读到中文示例标题",
+  "PASS python-pptx：7 张、页面 960×540pt",
+  "PASS python-pptx：版式名称含 7 个中文母版",
+  "PASS python-pptx：每张示例页用对了母版",
+  "PASS python-pptx：封面占位图位置与网格计算一致（±0.05pt）",
+  "PASS python-pptx：封面示例文字",
+  "PASS python-pptx：备注里有占位图替换说明",
+  "PASS Style Dictionary：CSS 变量含金箔色",
+  "PASS Style Dictionary：栏距输出 32.4px",
+  "PASS Style Dictionary：h1 字号输出 57px",
+  "PASS Style Dictionary：字体栈输出",
+  "PASS pdf-lib 能解析导出的 PDF：8 页 960×540",
+  "PASS poppler 打开 PDF 无报错、8 页",
+  "PASS proposal-master-4x3-8col：python-pptx 读回 7 张、尺寸对、封面占位图位置对",
+  "PASS proposal-master-4x3-8col：pdf-lib 解析 8 页、尺寸对",
+  "PASS proposal-master-A3-6col：python-pptx 读回 7 张、尺寸对、封面占位图位置对",
+  "PASS proposal-master-A3-6col：pdf-lib 解析 8 页、尺寸对"
+ ]
+}

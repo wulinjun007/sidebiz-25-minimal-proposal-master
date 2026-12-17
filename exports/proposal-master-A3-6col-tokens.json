@@ -1,0 +1,214 @@
+{
+  "$description": "高留白极简提案母版 token（DTCG 格式）。尺寸按 Figma 画板 2381.2×1683.8 px 换算（PPT 中 1pt = 0.5 个这里的 px）。",
+  "color": {
+    "paper": {
+      "$type": "color",
+      "$value": "#f7f5f0"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#26231f"
+    },
+    "grey": {
+      "$type": "color",
+      "$value": "#6f6a62"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#d9d4ca"
+    },
+    "gold": {
+      "$type": "color",
+      "$value": "#a88a52"
+    },
+    "image": {
+      "$type": "color",
+      "$value": "#e7e3da"
+    }
+  },
+  "grid": {
+    "frameWidth": {
+      "$type": "dimension",
+      "$value": {
+        "value": 2381.2,
+        "unit": "px"
+      }
+    },
+    "frameHeight": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1683.8,
+        "unit": "px"
+      }
+    },
+    "marginTop": {
+      "$type": "dimension",
+      "$value": {
+        "value": 269.4,
+        "unit": "px"
+      }
+    },
+    "marginSide": {
+      "$type": "dimension",
+      "$value": {
+        "value": 269.4,
+        "unit": "px"
+      }
+    },
+    "marginBottom": {
+      "$type": "dimension",
+      "$value": {
+        "value": 538.8,
+        "unit": "px"
+      }
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": {
+        "value": 67.4,
+        "unit": "px"
+      }
+    },
+    "column": {
+      "$type": "dimension",
+      "$value": {
+        "value": 250.9,
+        "unit": "px"
+      }
+    },
+    "baseline": {
+      "$type": "dimension",
+      "$value": {
+        "value": 21,
+        "unit": "px"
+      }
+    },
+    "columns": {
+      "$type": "number",
+      "$value": 6
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Han Sans SC",
+        "Noto Sans CJK SC",
+        "PingFang SC",
+        "Microsoft YaHei",
+        "sans-serif"
+      ]
+    },
+    "serif": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Han Serif SC",
+        "Noto Serif CJK SC",
+        "Songti SC",
+        "serif"
+      ]
+    }
+  },
+  "size": {
+    "caption": {
+      "$type": "dimension",
+      "$value": {
+        "value": 19,
+        "unit": "px"
+      }
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": {
+        "value": 28,
+        "unit": "px"
+      }
+    },
+    "h3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 42,
+        "unit": "px"
+      }
+    },
+    "h2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 63,
+        "unit": "px"
+      }
+    },
+    "h1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 95,
+        "unit": "px"
+      }
+    },
+    "display": {
+      "$type": "dimension",
+      "$value": {
+        "value": 142,
+        "unit": "px"
+      }
+    }
+  },
+  "lineHeight": {
+    "caption": {
+      "$type": "dimension",
+      "$value": {
+        "value": 28.5,
+        "unit": "px"
+      }
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": {
+        "value": 42,
+        "unit": "px"
+      }
+    },
+    "h3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 63,
+        "unit": "px"
+      }
+    },
+    "h2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 84,
+        "unit": "px"
+      }
+    },
+    "h1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 126,
+        "unit": "px"
+      }
+    },
+    "display": {
+      "$type": "dimension",
+      "$value": {
+        "value": 189,
+        "unit": "px"
+      }
+    }
+  },
+  "$extensions": {
+    "proposal-master": {
+      "params": {
+        "ratio": "A3",
+        "margin": 0.16,
+        "bottomRatio": 2,
+        "cols": 6,
+        "gutter": 0.04,
+        "base": 14,
+        "scale": 1.5
+      },
+      "pxPerPt": 2
+    }
+  }
+}

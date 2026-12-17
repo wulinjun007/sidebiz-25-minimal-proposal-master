@@ -1,0 +1,214 @@
+{
+  "$description": "高留白极简提案母版 token（DTCG 格式）。尺寸按 Figma 画板 1920×1080 px 换算（PPT 中 1pt = 0.5 个这里的 px）。",
+  "color": {
+    "paper": {
+      "$type": "color",
+      "$value": "#f7f5f0"
+    },
+    "ink": {
+      "$type": "color",
+      "$value": "#26231f"
+    },
+    "grey": {
+      "$type": "color",
+      "$value": "#6f6a62"
+    },
+    "line": {
+      "$type": "color",
+      "$value": "#d9d4ca"
+    },
+    "gold": {
+      "$type": "color",
+      "$value": "#a88a52"
+    },
+    "image": {
+      "$type": "color",
+      "$value": "#e7e3da"
+    }
+  },
+  "grid": {
+    "frameWidth": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1920,
+        "unit": "px"
+      }
+    },
+    "frameHeight": {
+      "$type": "dimension",
+      "$value": {
+        "value": 1080,
+        "unit": "px"
+      }
+    },
+    "marginTop": {
+      "$type": "dimension",
+      "$value": {
+        "value": 129.6,
+        "unit": "px"
+      }
+    },
+    "marginSide": {
+      "$type": "dimension",
+      "$value": {
+        "value": 129.6,
+        "unit": "px"
+      }
+    },
+    "marginBottom": {
+      "$type": "dimension",
+      "$value": {
+        "value": 194.4,
+        "unit": "px"
+      }
+    },
+    "gutter": {
+      "$type": "dimension",
+      "$value": {
+        "value": 32.4,
+        "unit": "px"
+      }
+    },
+    "column": {
+      "$type": "dimension",
+      "$value": {
+        "value": 108.7,
+        "unit": "px"
+      }
+    },
+    "baseline": {
+      "$type": "dimension",
+      "$value": {
+        "value": 18,
+        "unit": "px"
+      }
+    },
+    "columns": {
+      "$type": "number",
+      "$value": 12
+    }
+  },
+  "font": {
+    "sans": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Han Sans SC",
+        "Noto Sans CJK SC",
+        "PingFang SC",
+        "Microsoft YaHei",
+        "sans-serif"
+      ]
+    },
+    "serif": {
+      "$type": "fontFamily",
+      "$value": [
+        "Source Han Serif SC",
+        "Noto Serif CJK SC",
+        "Songti SC",
+        "serif"
+      ]
+    }
+  },
+  "size": {
+    "caption": {
+      "$type": "dimension",
+      "$value": {
+        "value": 18,
+        "unit": "px"
+      }
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": {
+        "value": 24,
+        "unit": "px"
+      }
+    },
+    "h3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 32,
+        "unit": "px"
+      }
+    },
+    "h2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 43,
+        "unit": "px"
+      }
+    },
+    "h1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 57,
+        "unit": "px"
+      }
+    },
+    "display": {
+      "$type": "dimension",
+      "$value": {
+        "value": 76,
+        "unit": "px"
+      }
+    }
+  },
+  "lineHeight": {
+    "caption": {
+      "$type": "dimension",
+      "$value": {
+        "value": 27,
+        "unit": "px"
+      }
+    },
+    "body": {
+      "$type": "dimension",
+      "$value": {
+        "value": 36,
+        "unit": "px"
+      }
+    },
+    "h3": {
+      "$type": "dimension",
+      "$value": {
+        "value": 54,
+        "unit": "px"
+      }
+    },
+    "h2": {
+      "$type": "dimension",
+      "$value": {
+        "value": 54,
+        "unit": "px"
+      }
+    },
+    "h1": {
+      "$type": "dimension",
+      "$value": {
+        "value": 72,
+        "unit": "px"
+      }
+    },
+    "display": {
+      "$type": "dimension",
+      "$value": {
+        "value": 108,
+        "unit": "px"
+      }
+    }
+  },
+  "$extensions": {
+    "proposal-master": {
+      "params": {
+        "ratio": "16:9",
+        "margin": 0.12,
+        "bottomRatio": 1.5,
+        "cols": 12,
+        "gutter": 0.03,
+        "base": 12,
+        "scale": 1.333
+      },
+      "pxPerPt": 2
+    }
+  }
+}

@@ -1,0 +1,411 @@
+{
+ "queriedFrom": "2026-12-17T02:28:18.352Z",
+ "queriedTo": "2026-12-17T02:29:29.650Z",
+ "via": "cursor-github getRepository + listCommits(per_page=1)",
+ "repos": [
+  {
+   "name": "gitbrent/PptxGenJS",
+   "info": {
+    "stars": 6479,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Build PowerPoint presentations with JavaScript. Works with Node, React, web browsers, and more.",
+    "pushed": "2025-11-28T20:17:14Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/gitbrent/PptxGenJS",
+    "full": "gitbrent/PptxGenJS"
+   },
+   "commit": {
+    "sha": "3c9ec1b687c174952166f6a34b5e87ebf69fa469",
+    "date": "2025-06-26T00:00:34Z",
+    "msg": "Merge pull request #1401 from gitbrent/version-401"
+   }
+  },
+  {
+   "name": "style-dictionary/style-dictionary",
+   "info": {
+    "stars": 4946,
+    "license": "Apache-2.0",
+    "archived": false,
+    "desc": "A build system for creating cross-platform styles.",
+    "pushed": "2026-12-16T12:30:39Z",
+    "lang": "JavaScript",
+    "url": "https://github.com/style-dictionary/style-dictionary",
+    "full": "style-dictionary/style-dictionary"
+   },
+   "commit": {
+    "sha": "539ed7f8f28d01fede11122966646a3d6011f1fe",
+    "date": "2026-12-16T12:28:42Z",
+    "msg": "chore: release (#1823)"
+   }
+  },
+  {
+   "name": "scanny/python-pptx",
+   "info": {
+    "stars": 3616,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Create Open XML PowerPoint documents in Python",
+    "pushed": "2024-08-07T17:36:44Z",
+    "lang": "Python",
+    "url": "https://github.com/scanny/python-pptx",
+    "full": "scanny/python-pptx"
+   },
+   "commit": {
+    "sha": "278b47b1dedd5b46ee84c286e77cdfb0bf4594be",
+    "date": "2024-08-07T17:33:54Z",
+    "msg": "fix(enum): replace read-only enum values"
+   }
+  },
+  {
+   "name": "tokens-studio/figma-plugin",
+   "info": {
+    "stars": 1639,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Official repository of the plugin 'Tokens Studio for Figma' (Figma Tokens)",
+    "pushed": "2026-12-16T08:00:05Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/tokens-studio/figma-plugin",
+    "full": "tokens-studio/figma-plugin"
+   },
+   "commit": {
+    "sha": "91e9d6ce00040231b4178dc474181b2e242e3960",
+    "date": "2026-12-14T07:55:35Z",
+    "msg": "docs: add security policy (#4051)"
+   }
+  },
+  {
+   "name": "tokens-studio/sd-transforms",
+   "info": {
+    "stars": 252,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Custom transforms for Style-Dictionary, to work with Design Tokens that are exported from Tokens Studio",
+    "pushed": "2025-12-10T09:42:27Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/tokens-studio/sd-transforms",
+    "full": "tokens-studio/sd-transforms"
+   },
+   "commit": {
+    "sha": "5066620531629a0e6a2f89f4365e1ad40d0c9216",
+    "date": "2025-12-10T09:36:33Z",
+    "msg": "Version Packages (#372)"
+   }
+  },
+  {
+   "name": "lukasoppermann/design-tokens",
+   "info": {
+    "stars": 1132,
+    "license": "MIT",
+    "archived": false,
+    "desc": "🎨 Figma plugin to export design tokens to json in an amazon style dictionary compatible format.",
+    "pushed": "2026-02-16T09:28:58Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/lukasoppermann/design-tokens",
+    "full": "lukasoppermann/design-tokens"
+   },
+   "commit": {
+    "sha": "0acc078fb07a101910e0ab7a2870e1cf9814ffb9",
+    "date": "2026-02-16T09:27:31Z",
+    "msg": "add excludeExtensionProp in UrlExportSettings"
+   }
+  },
+  {
+   "name": "design-tokens/community-group",
+   "info": {
+    "stars": 2207,
+    "license": "NOASSERTION",
+    "archived": false,
+    "desc": "This is the official DTCG repository for the design tokens site and specification.",
+    "pushed": "2026-12-16T23:05:52Z",
+    "lang": "HTML",
+    "url": "https://github.com/design-tokens/community-group",
+    "full": "design-tokens/community-group"
+   },
+   "commit": {
+    "sha": "882ebd6716abef9a46d8ef5fb12e82009d6cee2e",
+    "date": "2026-09-08T23:13:45Z",
+    "msg": "build(deps-dev): bump sharp from 0.35.0 to 0.35.4 (#443)"
+   }
+  },
+  {
+   "name": "Hopding/pdf-lib",
+   "info": {
+    "stars": 8724,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Create and modify PDF documents in any JavaScript environment",
+    "pushed": "2024-07-17T12:18:51Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/Hopding/pdf-lib",
+    "full": "Hopding/pdf-lib"
+   },
+   "commit": {
+    "sha": "93dd36e85aa659a3bca09867d2d8fac172501fbe",
+    "date": "2021-11-12T00:13:45Z",
+    "msg": "Merge branch 'master' of github.com:Hopding/pdf-lib"
+   }
+  },
+  {
+   "name": "marp-team/marp-cli",
+   "info": {
+    "stars": 3971,
+    "license": "MIT",
+    "archived": false,
+    "desc": "A CLI interface for Marp and Marpit based converters",
+    "pushed": "2026-09-08T14:24:15Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/marp-team/marp-cli",
+    "full": "marp-team/marp-cli"
+   },
+   "commit": {
+    "sha": "ffc4128626cbc64965fe1cc805717c6d4438c384",
+    "date": "2026-09-08T14:23:33Z",
+    "msg": "[ci skip] Update CHANGELOG.md"
+   }
+  },
+  {
+   "name": "slidevjs/slidev",
+   "info": {
+    "stars": 49865,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Presentation Slides for Developers",
+    "pushed": "2026-12-17T01:52:35Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/slidevjs/slidev",
+    "full": "slidevjs/slidev"
+   },
+   "commit": {
+    "sha": "5bbb54da59e6729da04a6e79632f45840879ee9b",
+    "date": "2026-12-17T01:52:25Z",
+    "msg": "chore: release v53.5.1"
+   }
+  },
+  {
+   "name": "hakimel/reveal.js",
+   "info": {
+    "stars": 72780,
+    "license": "MIT",
+    "archived": false,
+    "desc": "The HTML Presentation Framework",
+    "pushed": "2026-09-30T19:38:13Z",
+    "lang": "JavaScript",
+    "url": "https://github.com/hakimel/reveal.js",
+    "full": "hakimel/reveal.js"
+   },
+   "commit": {
+    "sha": "e240e175232fa2de660a02bc0d7bf5f655b159bb",
+    "date": "2026-09-30T19:38:07Z",
+    "msg": "fix syncSlide not loading background iframes on the current slide"
+   }
+  },
+  {
+   "name": "adobe-fonts/source-han-sans",
+   "info": {
+    "stars": 17592,
+    "license": "NOASSERTION",
+    "archived": false,
+    "desc": "Source Han Sans | 思源黑体 | 思源黑體 | 思源黑體 香港 | 源ノ角ゴシック | 본고딕",
+    "pushed": "2025-06-25T03:30:03Z",
+    "lang": "Python",
+    "url": "https://github.com/adobe-fonts/source-han-sans",
+    "full": "adobe-fonts/source-han-sans"
+   },
+   "commit": {
+    "sha": "0b993716f6910f0c8e00f957c767ab3cf5cb7602",
+    "date": "2025-06-18T20:25:31Z",
+    "msg": "Version 2.005 sources"
+   }
+  },
+  {
+   "name": "notofonts/noto-cjk",
+   "info": {
+    "stars": 4217,
+    "license": null,
+    "archived": false,
+    "desc": "Noto CJK fonts",
+    "pushed": "2025-12-16T05:18:51Z",
+    "lang": "Python",
+    "url": "https://github.com/notofonts/noto-cjk",
+    "full": "notofonts/noto-cjk"
+   },
+   "commit": {
+    "sha": "f8d157532fbfaeda587e826d4cd5b21a49186f7c",
+    "date": "2024-09-19T09:26:59Z",
+    "msg": "Be more MS-friendly"
+   }
+  },
+  {
+   "name": "2metres/typographic",
+   "info": {
+    "stars": 678,
+    "license": "MIT",
+    "archived": false,
+    "desc": "Easy SCSS or Stylus responsive typography with vertical rhythm, modular scale, font stacks, and more.",
+    "pushed": "2019-01-16T05:16:32Z",
+    "lang": "CSS",
+    "url": "https://github.com/2metres/typographic",
+    "full": "2metres/typographic"
+   },
+   "commit": {
+    "sha": "e42385bd7d3506cfdf2f68fc5c842ac2f9c1ec5d",
+    "date": "2016-10-09T16:10:41Z",
+    "msg": "Update README.md"
+   }
+  },
+  {
+   "name": "ianrose/typesettings",
+   "info": {
+    "stars": 383,
+    "license": "MIT",
+    "archived": false,
+    "desc": "A Sass or Stylus toolkit that sets type in Ems based on modular scale, vertical rhythm, and responsive ratio based headlines.",
+    "pushed": "2022-12-11T20:29:07Z",
+    "lang": "SCSS",
+    "url": "https://github.com/ianrose/typesettings",
+    "full": "ianrose/typesettings"
+   },
+   "commit": {
+    "sha": "21b95f4b3e6e4765d9ec62f4db46304b9e1b9264",
+    "date": "2020-12-06T02:02:04Z",
+    "msg": "single bundle js for sass and stylus (#51)"
+   }
+  },
+  {
+   "name": "jpedroribeiro/Baseliner",
+   "info": {
+    "stars": 47,
+    "license": "MIT",
+    "archived": false,
+    "desc": "All your baseline are belong to us",
+    "pushed": "2026-09-06T07:30:39Z",
+    "lang": "JavaScript",
+    "url": "https://github.com/jpedroribeiro/Baseliner",
+    "full": "jpedroribeiro/Baseliner"
+   },
+   "commit": {
+    "sha": "a06366d6f5c80229516f911633209136a3e0434a",
+    "date": "2026-05-09T17:23:51Z",
+    "msg": "Bump rollup from 2.79.2 to 2.80.0 (#95)"
+   }
+  },
+  {
+   "name": "jeromev/baselinegrid.scss",
+   "info": {
+    "stars": 28,
+    "license": "MIT",
+    "archived": false,
+    "desc": "A small set of tools, in SCSS, to align text to a baseline grid.",
+    "pushed": "2026-10-16T10:39:48Z",
+    "lang": "SCSS",
+    "url": "https://github.com/jeromev/baselinegrid.scss",
+    "full": "jeromev/baselinegrid.scss"
+   },
+   "commit": {
+    "sha": "4be0a596ae55bce664a645ab12745395e22566eb",
+    "date": "2026-08-04T19:01:10Z",
+    "msg": "v3.2.0: add the Fira Sans font metrics preset"
+   }
+  },
+  {
+   "name": "penpot/penpot",
+   "info": {
+    "stars": 63551,
+    "license": "MPL-2.0",
+    "archived": false,
+    "desc": "Penpot: The open-source design platform for Product teams that need scalable collaboration.",
+    "pushed": "2026-12-17T00:10:39Z",
+    "lang": "Clojure",
+    "url": "https://github.com/penpot/penpot",
+    "full": "penpot/penpot"
+   },
+   "commit": {
+    "sha": "9646ebd53599da3295c711ae672ba779e172d21e",
+    "date": "2026-12-16T22:22:05Z",
+    "msg": ":arrow_up: Update dependency pnpm to v12.29.0 (#13443)"
+   }
+  },
+  {
+   "name": "LibreOffice/core",
+   "info": {
+    "stars": 4800,
+    "license": "GPL-3.0",
+    "archived": false,
+    "desc": "Read-only LibreOffice core repo - no pull request (use gerrit instead https://gerrit.libreoffice.org/) - don't download zip, use https://dev-www.libreoffice.org/bundles/  instead",
+    "pushed": "2026-12-16T22:04:30Z",
+    "lang": "C++",
+    "url": "https://github.com/LibreOffice/core",
+    "full": "LibreOffice/core"
+   },
+   "commit": {
+    "sha": "a15d10e84f789df259e5ce5cae10dfa00ba09839",
+    "date": "2026-12-16T21:53:47Z",
+    "msg": "update credits"
+   }
+  },
+  {
+   "name": "microsoft/playwright",
+   "info": {
+    "stars": 102689,
+    "license": "Apache-2.0",
+    "archived": false,
+    "desc": "Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. ",
+    "pushed": "2026-12-17T01:55:37Z",
+    "lang": "TypeScript",
+    "url": "https://github.com/microsoft/playwright",
+    "full": "microsoft/playwright"
+   },
+   "commit": {
+    "sha": "d4b2d94168e1ccf49a2e1105cef3f2fec7f342a0",
+    "date": "2026-12-17T01:43:57Z",
+    "msg": "fix(mcp): resolve dangling symlinks before checking file access (#44828)"
+   }
+  },
+  {
+   "name": "dequelabs/axe-core",
+   "info": {
+    "stars": 8031,
+    "license": "MPL-2.0",
+    "archived": false,
+    "desc": "Accessibility engine for automated Web UI testing",
+    "pushed": "2026-12-16T21:06:33Z",
+    "lang": "HTML",
+    "url": "https://github.com/dequelabs/axe-core",
+    "full": "dequelabs/axe-core"
+   },
+   "commit": {
+    "sha": "2c38c3e16dc302b228424e60f42b3e8fa34c43ce",
+    "date": "2026-12-15T14:45:27Z",
+    "msg": "fix(utils/preload): cancel in-flight stylesheet requests when preload fails (#5617)"
+   }
+  },
+  {
+   "name": "longplay45/swiss-grid-generator",
+   "err": "repo ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"longplay45/swiss-grid-generat commit ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"longplay45/swiss-grid-generat"
+  },
+  {
+   "name": "summersummer-liu/dsh-swiss-grid",
+   "err": "repo ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"summersummer-liu/dsh-swiss-gr commit ConnectorError: {\n  \"error\": \"scm_repo_not_accessible\",\n  \"provider\": \"github\",\n  \"repo\": \"summersummer-liu/dsh-swiss-gr"
+  },
+  {
+   "name": "GordenSun/GordenPPTSkill",
+   "info": {
+    "stars": 4594,
+    "license": "NOASSERTION",
+    "archived": false,
+    "desc": "AI-friendly PPT builder skill: 17 hand-polished Chinese PPTX templates + non-destructive text-only editing tools (python-pptx based). Pick a template, write edits.json, build a real .pptx with the layout intact. Personal/research use only.",
+    "pushed": "2026-06-22T05:48:17Z",
+    "lang": "Python",
+    "url": "https://github.com/GordenSun/GordenPPTSkill",
+    "full": "GordenSun/GordenPPTSkill"
+   },
+   "commit": {
+    "sha": "7d4a61cbd8363b92e4a30784f8ca460a0a2b0a33",
+    "date": "2026-06-22T05:48:07Z",
+    "msg": "chore: gitignore Office lock files (~$*)"
+   }
+  }
+ ]
+}

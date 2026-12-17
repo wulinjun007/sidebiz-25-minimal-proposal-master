@@ -1,0 +1,37 @@
+[
+ {
+  "test": "全组合校验（写 t1 前的首次运行）",
+  "first": "8 列时 6 个版式报“超出内容区”，最后一列右缘超出 0.04pt",
+  "cause": "列宽先四舍五入到 0.01pt（89.625 → 89.63），再累加 7 次，误差累积",
+  "fix": "列线和列右缘都从未取整的列宽计算，另存 ends 数组",
+  "type": "真实 bug"
+ },
+ {
+  "test": "t3 Top 3：LibreOffice 打开 PPTX",
+  "first": "断言页面等于 960×540pt 失败，LibreOffice 转出的 PDF 是 960.009×540",
+  "cause": "LibreOffice 内部用 1/100 mm 存页面尺寸，960pt = 338.667mm 被取整成 338.67mm，回算成 960.009pt；PPTX 里写的是 12192000 EMU，python-pptx 读回是 960pt",
+  "fix": "导出文件本身没问题，断言改为 ±0.1pt 容差，并在报告里注明这一换算误差",
+  "type": "测试写得太严"
+ },
+ {
+  "test": "t3 Top 3：LibreOffice 渲染 PPTX 后人工看图",
+  "first": "标题、章节名在 LibreOffice 里居中显示，和网页预览的左对齐不一致；目录页只有“目录”两个字，没有条目",
+  "cause": "PptxGenJS 的占位符没写 align 时，标题类占位符在 LibreOffice 里按居中处理；示例内容表里漏了目录页的 list 和页码",
+  "fix": "母版占位符和示例文字都显式写 align:'left'、valign:'top'；补上目录条目和页码，重新导出后再转 PDF 核对",
+  "type": "真实 bug（断言没抓到，看渲染图才发现）"
+ },
+ {
+  "test": "t5 页面工具：键盘切换缩略图后的焦点",
+  "first": "按 Enter 切换版式后，焦点掉回 body（document.activeElement 无 outline），键盘用户得从头 Tab",
+  "cause": "render() 每次用 innerHTML 重建缩略图按钮，原来获得焦点的按钮被销毁",
+  "fix": "点击缩略图后重绘，再把焦点放回当前版式的按钮",
+  "type": "真实 bug（可访问性）"
+ },
+ {
+  "test": "shot25 首页首次截图",
+  "first": "styles.css 返回 404，页面无样式；390 宽横向溢出 658px；SVG 图表报“未加载”",
+  "cause": "写样式表的那一步因脚本类型检查失败没有执行，文件根本不存在；SVG 用了 loading=lazy，测试滚动太快，图片还没请求",
+  "fix": "补写 styles.css，窄屏的 grid 列改成 minmax(0,1fr)；测试里先把 lazy 图片改成立即加载并等待完成，再检查 alt 和加载状态",
+  "type": "流程失误 + 测试写法问题"
+ }
+]

@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>高留白极简提案母版 · 排版工具</title>
+<meta name="description" content="调留白、网格和字号阶梯，实时预览 7 种提案版式，导出 PPTX、PDF 网格规格和 Figma 可用的 DTCG token。">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<div class="wrap">
+<header class="head">
+  <p class="label">排版母版工具 · No. 25</p>
+  <h1>高留白极简提案母版</h1>
+  <p class="sub">建筑、工业、产品提案用。调参数后 7 种版式实时更新；导出的 PPTX 带母版和示例页，PDF 是网格规格线框，token 可导入 Figma。所有计算在浏览器本地完成，不联网。</p>
+</header>
+<main class="tool">
+  <form id="ctl" class="ctl" aria-label="母版参数">
+    <fieldset>
+      <legend>页面比例</legend>
+      <label><input type="radio" name="ratio" value="16:9" checked> 16:9</label>
+      <label><input type="radio" name="ratio" value="4:3"> 4:3</label>
+      <label><input type="radio" name="ratio" value="A3"> A3 横向</label>
+    </fieldset>
+    <div class="f"><label for="margin">留白（边距占短边）<output id="o-margin" for="margin"></output></label><input type="range" id="margin" min="4" max="20" step="1" value="12"></div>
+    <div class="f"><label for="bottomRatio">下边距倍数<output id="o-bottomRatio" for="bottomRatio"></output></label><input type="range" id="bottomRatio" min="1" max="2" step="0.1" value="1.5"></div>
+    <div class="f"><label for="cols">列数</label><select id="cols"><option>6</option><option>8</option><option selected>12</option></select></div>
+    <div class="f"><label for="gutter">栏距（占短边）<output id="o-gutter" for="gutter"></output></label><input type="range" id="gutter" min="1" max="6" step="0.5" value="3"></div>
+    <div class="f"><label for="base">正文字号（pt）<output id="o-base" for="base"></output></label><input type="range" id="base" min="9" max="18" step="1" value="12"></div>
+    <div class="f"><label for="scale">字号比例</label><select id="scale">
+      <option value="1.2">1.2 小三度</option><option value="1.25">1.25 大三度</option><option value="1.333" selected>1.333 纯四度</option>
+      <option value="1.414">1.414 增四度</option><option value="1.5">1.5 纯五度</option><option value="1.618">1.618 黄金比</option></select></div>
+    <fieldset>
+      <legend>参考线</legend>
+      <label><input type="checkbox" id="showGrid" checked> 列网格</label>
+      <label><input type="checkbox" id="showBaseline"> 基线</label>
+    </fieldset>
+    <div class="exports">
+      <p class="label">导出</p>
+      <button type="button" class="btn" id="ex-pptx">PPTX 母版 + 示例页</button>
+      <button type="button" class="btn" id="ex-pdf">PDF 网格规格</button>
+      <button type="button" class="btn" id="ex-token">Figma token（JSON）</button>
+      <p id="ex-msg" role="status" class="small"></p>
+    </div>
+  </form>
+  <section class="preview" aria-label="预览">
+    <div class="big"><div id="big" role="img" aria-label="当前版式大图预览"></div>
+      <div class="caption"><p class="label" id="big-name"></p><p id="big-meta" class="small"></p></div></div>
+    <div class="thumbs" role="group" aria-label="选择版式" id="thumbs"></div>
+    <h2 class="label">规格</h2>
+    <div id="spec"></div>
+  </section>
+</main>
+<footer class="foot small">示例项目「滨水社区图书馆」为虚构；预览和导出只用灰色占位图，不含任何第三方图片。字体建议思源黑体 / 思源宋体（SIL OFL 1.1，可商用），系统没有时会回退到苹方、微软雅黑。</footer>
+</div>
+<script src="lib/master-core.js"></script>
+<script src="vendor/pptxgen.bundle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
