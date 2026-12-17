@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+trials/node_modules/
+trials/out/
+screenshots/
+exports/*.pptx
+exports/*.pdf
+.DS_Store

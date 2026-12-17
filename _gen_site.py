@@ -74,8 +74,7 @@ def repo_svg(r):
         bx = 36 + (i % 2) * 290; yy = 340 + (i // 2) * 30
         o.append(f'<text x="{bx}" y="{yy + 9}" font-size="12" fill="{GREY}">{lab}</text><line x1="{bx + 64}" x2="{bx + 224}" y1="{yy + 5}" y2="{yy + 5}" stroke="{LINE}" stroke-width="1"/><line x1="{bx + 64}" x2="{bx + 64 + 160 * v / m:.1f}" y1="{yy + 5}" y2="{yy + 5}" stroke="{INK}" stroke-width="3"/><text x="{bx + 234}" y="{yy + 9}" font-size="12" fill="{INK}">{v}/{m}</text>')
     o.append("</svg>"); return "".join(o)
-(ROOT / "diagrams").mkdir(exist_ok=True)
-for r in repos: (ROOT / f"diagrams/repo-{r['rank']:02d}.svg").write_text(repo_svg(r), encoding="utf-8")
+# 旧版项目展签 SVG 已由新版首页取代，不再生成。
 
 def scores_svg():
     W, H = 980, 50 + 26 * len(repos) + 30; o = svg_open(W, H, "20 个仓库总分条形图")
@@ -107,10 +106,7 @@ def tests_svg():
         y = 26 + i * 34; p, t = b.get("pass", 0), b.get("total", 0)
         o.append(f'<text x="20" y="{y + 12}" font-size="13" fill="{INK}">{E(a)}</text><line x1="200" x2="860" y1="{y + 7}" y2="{y + 7}" stroke="{LINE}"/><line x1="200" x2="{200 + 660 * (p / t if t else 0):.1f}" y1="{y + 7}" y2="{y + 7}" stroke="{INK}" stroke-width="4"/><text x="880" y="{y + 12}" font-size="13" fill="{INK}">{p}/{t}</text>')
     o.append("</svg>"); return "".join(o)
-(ROOT / "media").mkdir(exist_ok=True)
-(ROOT / "media/scores.svg").write_text(scores_svg(), encoding="utf-8")
-(ROOT / "media/flow.svg").write_text(flow_svg(), encoding="utf-8")
-(ROOT / "media/tests.svg").write_text(tests_svg(), encoding="utf-8")
+# 旧版图表 SVG 已由新版首页的交互组件取代，不再生成。
 
 def tbl(head, rows, cls=""):
     h = "".join(f'<th scope="col">{E(str(x))}</th>' for x in head)
@@ -182,7 +178,7 @@ page = f'''<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta n
 <meta name="description" content="建筑、工业、产品提案的高留白极简 PPT 母版：7 种版式、3 种比例、可调网格工具，导出 PPTX / PDF / Figma token。"><link rel="stylesheet" href="styles.css"></head>
 <body><a class="skip" href="#tool">跳到工具</a><main class="wrap">{body}</main><footer class="foot wrap"><p>示例项目为虚构；插图为 AI 生成；代码 MIT 许可，内含 PptxGenJS（MIT）。没有发帖、上架或联系任何人。</p></footer>
 <script src="assets/img-data.js"></script><script>(function(){{var f=document.getElementById('tool-frame');function fit(){{try{{var d=f.contentDocument;if(d&&d.body)f.style.height=(d.documentElement.scrollHeight+4)+'px';}}catch(e){{}}}}f.addEventListener('load',function(){{fit();try{{new ResizeObserver(fit).observe(f.contentDocument.body);}}catch(e){{}}}});addEventListener('resize',fit);}})();document.querySelectorAll('img[data-img]').forEach(function(i){{var s=window.IMG&&window.IMG[i.getAttribute('data-img')];if(s)i.src=s;}});</script></body></html>'''
-(ROOT / "index.html").write_text(page, encoding="utf-8")
+# 新版首页为静态 index.html（设计文件），数据由 _build_site.py 注入 assets/site-data.js；这里不再写旧版首页。
 
 def md_table(h, rows): return "| " + " | ".join(map(str, h)) + " |\n|" + "---|" * len(h) + "\n" + "".join("| " + " | ".join(str(fill(c)).replace("|", "/").replace("\n", " ") for c in r) + " |\n" for r in rows) + "\n"
 def md_sec(s):
@@ -206,4 +202,5 @@ md.append("## 08 思维模型\n\n" + "".join(f"- **{a}**：{b}（{c}）\n" for a
 md.append("## 09 去 AI 味\n\n" + "".join(f"- R{x['r']} {x['title']}：{x['found']} → {x['change']}（{x['result']}）\n" for x in ROUNDS))
 md.append("## 10 验证\n\n" + md_table(["检查", "结果", "原始记录"], ver_rows))
 (ROOT / "report.md").write_text("\n".join(md), encoding="utf-8")
-print("built", len(repos), "top3", [r["name"] for r in TOP3], len(page), "ws", WS)
+subprocess.run([sys.executable, str(ROOT / "_build_site.py")], check=True)
+print("built report + samples + site-data;", len(repos), "repos; top3", [r["name"] for r in TOP3], "ws", WS)
